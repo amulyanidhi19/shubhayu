@@ -72,7 +72,7 @@ export async function POST(req: Request) {
   try {
     const { Resend } = await import("resend");
     const resend = new Resend(apiKey);
-    const { error } = await resend.emails.send({
+    const { data, error } = await resend.emails.send({
       from,
       to,
       replyTo: email,
@@ -80,10 +80,29 @@ export async function POST(req: Request) {
       html,
     });
     if (error) {
-      return NextResponse.json({ error: "Could not send. Try email directly." }, { status: 502 });
+      // Surface Resend's actual reason (invalid key, unverified domain,
+      // test-mode recipient restriction, etc.) so failures are diagnosable.
+      console.error("Resend error:", error);
+      return NextResponse.json(
+        {
+          error: "Could not send. Try email directly.",
+          detail: error.message ?? String(error),
+          name: (error as { name?: string }).name,
+          sentTo: to,
+          sentFrom: from,
+        },
+        { status: 502 }
+      );
     }
-    return NextResponse.json({ ok: true });
-  } catch {
-    return NextResponse.json({ error: "Could not send. Try email directly." }, { status: 502 });
+    return NextResponse.json({ ok: true, id: data?.id });
+  } catch (e) {
+    console.error("Contact route exception:", e);
+    return NextResponse.json(
+      {
+        error: "Could not send. Try email directly.",
+        detail: e instanceof Error ? e.message : String(e),
+      },
+      { status: 502 }
+    );
   }
 }
