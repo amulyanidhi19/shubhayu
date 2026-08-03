@@ -8,12 +8,12 @@ export default function AuroraBg() {
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
       {/* Base gradient */}
-      <div className="absolute inset-0 bg-[radial-gradient(120%_120%_at_50%_-10%,#1b2557_0%,#0e1430_55%,#080c1f_100%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(120%_120%_at_50%_-10%,#2c1f15_0%,#17100b_55%,#0d0906_100%)]" />
 
-      {/* Aurora blobs */}
-      <div className="absolute left-[8%] top-[6%] h-[46vw] w-[46vw] rounded-full bg-[radial-gradient(circle,rgba(46,59,128,0.55),transparent_62%)] blur-3xl motion-safe:animate-aurora" />
-      <div className="absolute right-[4%] top-[18%] h-[40vw] w-[40vw] rounded-full bg-[radial-gradient(circle,rgba(201,162,75,0.16),transparent_60%)] blur-3xl motion-safe:animate-aurora2" />
-      <div className="absolute bottom-[-10%] left-[30%] h-[42vw] w-[42vw] rounded-full bg-[radial-gradient(circle,rgba(35,47,107,0.5),transparent_62%)] blur-3xl motion-safe:animate-aurora" />
+      {/* Aurora blobs — warm cognac, copper & gold */}
+      <div className="absolute left-[8%] top-[6%] h-[46vw] w-[46vw] rounded-full bg-[radial-gradient(circle,rgba(120,74,42,0.5),transparent_62%)] blur-3xl motion-safe:animate-aurora" />
+      <div className="absolute right-[4%] top-[18%] h-[40vw] w-[40vw] rounded-full bg-[radial-gradient(circle,rgba(207,162,78,0.18),transparent_60%)] blur-3xl motion-safe:animate-aurora2" />
+      <div className="absolute bottom-[-10%] left-[30%] h-[42vw] w-[42vw] rounded-full bg-[radial-gradient(circle,rgba(90,54,35,0.5),transparent_62%)] blur-3xl motion-safe:animate-aurora" />
 
       {/* Fine grid */}
       <div

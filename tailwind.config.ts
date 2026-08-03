@@ -9,21 +9,25 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Brand system carried from the business-plan deck
+        // Warm brand system — espresso/cognac base with a gold + copper glow
         ink: {
-          DEFAULT: "#0E1430", // deepest navy
-          800: "#141C3F",
-          700: "#1B2557",
-          600: "#232F6B",
-          500: "#2E3B80",
+          DEFAULT: "#17100B", // deepest warm espresso
+          800: "#1F160F",
+          700: "#2C1F15", // warm coffee
+          600: "#3A2A1B",
+          500: "#4A3623",
         },
         gold: {
-          DEFAULT: "#C9A24B",
-          light: "#E4C878",
-          dark: "#A9863A",
+          DEFAULT: "#CFA24E",
+          light: "#EBC97E",
+          dark: "#AC8438",
         },
-        cream: "#F4F1EA",
-        slateish: "#9AA3C0",
+        copper: {
+          DEFAULT: "#C0724A",
+          light: "#D98E62",
+        },
+        cream: "#F6EFE3",
+        slateish: "#B6A78F", // warm taupe for secondary text
       },
       fontFamily: {
         serif: ["var(--font-fraunces)", "Georgia", "serif"],

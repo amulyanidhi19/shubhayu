@@ -66,7 +66,7 @@ export default function Contact() {
     >
       {/* Ambient glow */}
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute left-1/2 top-0 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(201,162,75,0.12),transparent_60%)] blur-3xl" />
+        <div className="absolute left-1/2 top-0 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(207,162,78,0.14),transparent_60%)] blur-3xl" />
       </div>
 
       <div className="relative mx-auto max-w-content px-5 sm:px-8">

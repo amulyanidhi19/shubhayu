@@ -58,13 +58,13 @@ export async function POST(req: Request) {
   }
 
   const html = `
-    <div style="font-family:system-ui,sans-serif;line-height:1.6;color:#0e1430">
+    <div style="font-family:system-ui,sans-serif;line-height:1.6;color:#17100b">
       <h2 style="margin:0 0 12px">New advisory enquiry</h2>
       <p><strong>Name:</strong> ${escapeHtml(name)}</p>
       <p><strong>Email:</strong> ${escapeHtml(email)}</p>
       ${company ? `<p><strong>Company:</strong> ${escapeHtml(company)}</p>` : ""}
       <p><strong>Message:</strong></p>
-      <p style="white-space:pre-wrap;border-left:3px solid #c9a24b;padding-left:12px">${escapeHtml(
+      <p style="white-space:pre-wrap;border-left:3px solid #cfa24e;padding-left:12px">${escapeHtml(
         message
       )}</p>
     </div>`;

@@ -68,7 +68,7 @@ export default function TiltCard({
             background: useTransform(
               [glowX, glowY],
               ([gx, gy]) =>
-                `radial-gradient(340px circle at ${gx} ${gy}, rgba(201,162,75,0.16), transparent 60%)`
+                `radial-gradient(340px circle at ${gx} ${gy}, rgba(207,162,78,0.16), transparent 60%)`
             ),
           }}
         />

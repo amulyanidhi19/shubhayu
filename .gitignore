@@ -31,5 +31,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 
-# source docs (keep local, not deployed)
+# source docs / raw asset drops (keep local, not deployed)
 *.pdf
+/shared image.jpg
+/headshot.jpg.png

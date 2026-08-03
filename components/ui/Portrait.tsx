@@ -61,13 +61,16 @@ export default function Portrait() {
           <Fallback />
         )}
 
+        {/* Warm wash — harmonises the photo's cool backdrop with the palette */}
+        <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-copper/20 via-transparent to-gold/15 mix-blend-soft-light" />
+
         {/* Sheen */}
-        <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-t from-ink/70 via-transparent to-transparent" />
+        <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-t from-ink/75 via-ink/10 to-transparent" />
         <div className="pointer-events-none absolute inset-0 z-20 rounded-[2rem] ring-1 ring-inset ring-white/10" />
       </div>
 
       {/* Glow behind */}
-      <div className="absolute -inset-6 -z-10 rounded-[3rem] bg-[radial-gradient(circle_at_50%_40%,rgba(201,162,75,0.18),transparent_65%)] blur-2xl" />
+      <div className="absolute -inset-6 -z-10 rounded-[3rem] bg-[radial-gradient(circle_at_50%_40%,rgba(207,162,78,0.2),transparent_65%)] blur-2xl" />
     </div>
   );
 }

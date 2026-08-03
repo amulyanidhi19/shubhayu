@@ -50,7 +50,7 @@ export default function MagneticButton({
     "group relative inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-medium tracking-wide transition-colors duration-300 will-change-transform";
   const styles =
     variant === "primary"
-      ? "bg-gold text-ink hover:bg-gold-light shadow-[0_10px_40px_-12px_rgba(201,162,75,0.7)]"
+      ? "bg-gold text-ink hover:bg-gold-light shadow-[0_10px_40px_-12px_rgba(207,162,78,0.7)]"
       : "border border-white/20 text-cream hover:border-gold/60 hover:text-gold-light";
 
   const content = (

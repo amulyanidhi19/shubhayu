@@ -31,8 +31,8 @@ export default function Monogram({ className = "h-9 w-9" }: { className?: string
       </text>
       <defs>
         <linearGradient id="mg" x1="0" y1="0" x2="48" y2="48">
-          <stop stopColor="#E4C878" />
-          <stop offset="1" stopColor="#C9A24B" />
+          <stop stopColor="#EBC97E" />
+          <stop offset="1" stopColor="#CFA24E" />
         </linearGradient>
       </defs>
     </svg>
