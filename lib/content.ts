@@ -212,7 +212,7 @@ export const timeline: Role[] = [
     period: "Sep 2024 – July 2026",
     location: "India",
     highlights: [
-      "Leads Talent Acquisition, People Success, Real Estate & Workplace, and Procurement / Workplace IT for a founder-driven banking-technology company transforming payments and credit globally.",
+      "Led Talent Acquisition, People Success, Real Estate & Workplace, and Procurement / Workplace IT for a founder-driven banking-technology company transforming payments and credit globally.",
     ],
   },
   {
