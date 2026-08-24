@@ -209,7 +209,7 @@ export const timeline: Role[] = [
   {
     company: "Zeta",
     title: "Chief People Officer",
-    period: "Sep 2024 – Present",
+    period: "Sep 2024 – July 2026",
     location: "India",
     highlights: [
       "Leads Talent Acquisition, People Success, Real Estate & Workplace, and Procurement / Workplace IT for a founder-driven banking-technology company transforming payments and credit globally.",
